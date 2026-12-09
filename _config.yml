@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Katy Blumer"
 title_separator          : "-"
 name                     : &name "Katy Blumer"
-description              : &description "Cornell PhD Student"
+description              : &description "Katy Blumer: Responsible Growth at YouTube; Cornell CS PhD"
 url                      : https://katyblumer.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "katyblumer.github.io"
@@ -82,8 +82,8 @@ analytics:
 author:
   name             : "Katy Blumer"
   avatar           : "profile.jpg"
-  bio              : "PhD Student @ Cornell CIS" #"Your biography for the left-hand sidebar"
-  location         : "Ithaca, NY"
+  bio              : "Responsible Growth @ YouTube. PhD, Cornell CS." #"Your biography for the left-hand sidebar"
+  location         :
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=fkpwCJ0AAAAJ&hl=en"

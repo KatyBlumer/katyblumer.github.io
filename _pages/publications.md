@@ -15,7 +15,7 @@ author_profile: true
 
 **[Bouba Beats Kiki, and Other Regularities in the Subjective Preferences of LLMs](https://arxiv.org/abs/2610.37692)**<br>
 **K. Blumer**, J. Kleinberg, R. Kumar, A. Tomkins.<br>
-*NeurIPS*, 2026.
+*NeurIPS*, 2026. [[poster]](/files/poster_neurips2026_bouba_kiki.pdf)
 
 **[Asymptotic Behavior of Transformers](https://arxiv.org/abs/2610.19358)**<br>
 **K. Blumer**, D.-C. Juan, J. Kleinberg, R. Kumar, C. Rashtchian, A. Tomkins.<br>
